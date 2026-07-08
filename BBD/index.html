@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="quiz-section">
+            <div class="book-content">
+                <h1 id="questionText">جَارٍ تَحْمِيلُ السُّؤَالِ...</h1>
+                <div class="buttons-container">
+                    <button onclick="handleAnswer(true)">نَعَمْ </button>
+                    <button onclick="handleAnswer(false)">لَا </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="result-section" class="hidden">
+            <div class="book-content">
+                <div id="confetti-wrapper"></div>
+                <h2 id="wishMessage"></h2>
+                <img id="birthdayGif" src="" alt="Birthday GIF" style="width: 100%; border-radius: 10px; margin-top: 20px;">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
